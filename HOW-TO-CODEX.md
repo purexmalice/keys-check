@@ -6,7 +6,7 @@ Official page: https://learn.chatgpt.com/docs/app (OpenAI's own ChatGPT docs)
 
 ## Step 1: Get the app
 
-Download the ChatGPT desktop app for your computer from the official page and install it like any other app. Sign in with your ChatGPT account. Any plan works. Free and Go have lower limits, so a paid plan is smoother.
+Download the ChatGPT desktop app from https://chatgpt.com/download and install it like any other app. Sign in with your ChatGPT account. Any plan works. Free and Go have lower limits, so a paid plan is smoother.
 
 ## Step 2: Download the skill
 

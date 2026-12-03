@@ -2,7 +2,7 @@
 
 A free AI skill that checks your project for leaked API keys, then walks you through capping what a key can cost you and rotating anything that got out.
 
-It's plain text. Your AI reads it and does the work, you don't type a command, and you stay in charge of every change.
+It's plain text. Your agent reads it and does the work, you don't type a command, and you stay in charge of every change. It's built for an agent (Codex, Claude Code or Grok Build). A plain chat can't see your project, so it points you to one.
 
 ## Who made this
 
@@ -30,32 +30,21 @@ Anyone who builds with AI keys (OpenAI, Anthropic, Google and the rest) and does
 
 ## Install it
 
+Get an agent if you don't have one: [Codex in the ChatGPT desktop app](https://chatgpt.com/download), [Claude Code in the Claude desktop app](https://claude.com/download) or [Grok Build](https://grok.com/product/build).
+
 1. Download `keys-check.zip` and keep it as a zip. The page at electrichead.ai/get/keys has it, and so does this repo.
-2. Open your agent in the folder where you saved it (Claude Code, Codex, Hermes or any agent that works in a folder).
+2. Open your agent in the folder where you saved it.
 3. Say: **Install the keys-check skill from keys-check.zip for me.**
 
-Your agent puts the skill where it keeps skills, and tells you where. After that, say "run my keys check" any time.
-
-| Where | What to do |
-| --- | --- |
-| Claude Code | Say the install line above. Steps in HOW-TO-CLAUDE-CODE.md |
-| Codex (ChatGPT app) | Say the install line above. Steps in HOW-TO-CODEX.md |
-| Hermes, Gemini CLI, Grok Build, others | Say the install line above. Steps in HOW-TO-OTHER-AGENTS.md |
-| Claude app (claude.ai) | Upload the zip under Customize, then Skills. Steps in HOW-TO-CLAUDE-APP.md |
-| ChatGPT app | Use the paste route. Steps in HOW-TO-CHATGPT.md |
-| Your phone | Use the paste route |
+Your agent puts the skill where it keeps skills, and tells you where. After that, say "run my keys check" any time. Steps per agent are in HOW-TO-CODEX.md, HOW-TO-CLAUDE-CODE.md and HOW-TO-OTHER-AGENTS.md.
 
 ## Needs
 
 Python 3.8 or newer for the scan. If your computer needs it, your agent tells you and points you to python.org/downloads. Your agent does everything else.
 
-## Paste route
-
-If your AI is a plain chat, open `api-key-lockdown.txt` and give it to the chat. Steps are in HOW-TO-CHATGPT.md and HOW-TO-CLAUDE-APP.md.
-
 ## Works on
 
-Tested by running real agents on this skill before it went public: Claude (through Claude Code) and ChatGPT's models (through Codex). The results are in `proof/`. Skills upload in the Claude app and ChatGPT follows each company's help pages, and we haven't clicked through it on every plan. Menus change. If a path in a step doesn't match what you see, use the search bar in the app's settings.
+Tested by running real agents on this skill before it went public: Claude (through Claude Code) and ChatGPT's models (through Codex). The results are in the `proof/` folder of the repo. Skills upload in the Claude app and ChatGPT follows each company's help pages, and we haven't clicked through it on every plan. Menus change. If a path in a step doesn't match what you see, use the search bar in the app's settings.
 
 ## Open source
 

@@ -4,14 +4,13 @@ Claude Code is Anthropic's agent. It's the Code tab inside the Claude desktop ap
 
 Official page: https://code.claude.com/docs/en/desktop-quickstart
 
-It needs a paid Claude plan: Pro, Max, Ultra, Team or Enterprise. On Free, use the paste route in `HOW-TO-CHATGPT.md` or `HOW-TO-CLAUDE-APP.md`.
+It needs a paid Claude plan: Pro, Max, Ultra, Team or Enterprise. On Free, Codex in the ChatGPT desktop app (`HOW-TO-CODEX.md`) is the other route.
 
 ## Step 1: Get the app
 
 Download the Claude desktop app from the official page and install it like any other app:
 
-- Mac: https://claude.ai/claude-code/desktop-download?platform=mac
-- Windows: https://claude.ai/claude-code/desktop-download?platform=win-x64
+https://claude.com/download
 
 Open it and sign in with your Claude account.
 

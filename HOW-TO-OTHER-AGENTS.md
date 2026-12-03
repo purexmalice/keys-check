@@ -1,12 +1,11 @@
-# Keys check for Hermes, Gemini CLI, Grok Build and other agents
+# Keys check for Grok Build, Hermes and other agents
 
 Any agent that works in a folder can use this skill.
 
 Official pages:
 
 - Hermes Agent: https://hermes-agent.nousresearch.com/
-- Gemini CLI: https://github.com/google-gemini/gemini-cli
-- Grok Build: https://docs.grok.com/build/overview
+- Grok Build: https://grok.com/product/build
 
 If an official page asks you to type commands, stop and use Codex (`HOW-TO-CODEX.md`) or Claude Code (`HOW-TO-CLAUDE-CODE.md`) instead.
 
